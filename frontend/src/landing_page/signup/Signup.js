@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import api from "../../api";
 
 function Signup() {
   const [formData, setFormData] = useState({
@@ -50,24 +51,12 @@ function Signup() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:3002/signup", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          name: formData.name.trim(),
-          phone: formData.phone.trim(),
-          email: formData.email.trim().toLowerCase(),
-          password: formData.password,
-        }),
+      await api.post("/signup", {
+        name: formData.name.trim(),
+        phone: formData.phone.trim(),
+        email: formData.email.trim().toLowerCase(),
+        password: formData.password,
       });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.message || "Signup failed.");
-      }
 
       setMessage("Account created successfully!");
 
@@ -79,7 +68,9 @@ function Signup() {
       });
     } catch (err) {
       setError(
-        err.message || "Unable to connect to the backend server."
+        err.response?.data?.message ||
+          err.message ||
+          "Unable to connect to the backend server."
       );
     } finally {
       setLoading(false);

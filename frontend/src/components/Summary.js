@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import axios from "axios";
+import api from "../api";
 
 const Summary = () => {
   const [holdings, setHoldings] = useState([]);
@@ -16,8 +16,8 @@ const Summary = () => {
 
   // Fetch holdings from MongoDB
   useEffect(() => {
-    axios
-      .get("http://localhost:3002/allHoldings")
+    api
+      .get("/allHoldings")
       .then((res) => {
         setHoldings(res.data);
       })

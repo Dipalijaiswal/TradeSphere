@@ -1,6 +1,7 @@
 
 import React from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import api from "../api";
 
 const Menu = () => {
   const location = useLocation();
@@ -14,7 +15,12 @@ const Menu = () => {
     { name: "Funds", path: "/dashboard/funds" },
   ];
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
+    try {
+      await api.post("/auth/logout");
+    } catch (error) {
+      // Local logout still succeeds if the backend is unavailable.
+    }
     localStorage.removeItem("token");
     localStorage.removeItem("user");
     navigate("/login");

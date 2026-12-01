@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import api from "../../api";
 import "./Login.css";
 
 function Login() {
@@ -20,27 +21,54 @@ function Login() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:3002/login", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          email: formData.email.trim().toLowerCase(),
-          password: formData.password,
-        }),
+      const response = await api.post("/login", {
+        email: formData.email.trim().toLowerCase(),
+        password: formData.password,
       });
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.message || "Unable to log in. Please try again.");
-      }
+      const data = response.data;
 
       localStorage.setItem("token", data.token);
       localStorage.setItem("user", JSON.stringify(data.user));
       navigate("/dashboard");
     } catch (requestError) {
-      setError(requestError.message || "Unable to connect to the server.");
+      setError(
+        requestError.response?.data?.message ||
+          requestError.message ||
+          "Unable to connect to the server."
+      );
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handlePasswordReset = async () => {
+    const email = window.prompt("Enter the email address for your account");
+    if (!email) return;
+
+    try {
+      const response = await api.post("/auth/forgot-password", {
+        email: email.trim().toLowerCase(),
+      });
+      setError("");
+
+      if (response.data.resetToken) {
+        const newPassword = window.prompt(
+          "Enter a new password (8+ characters)"
+        );
+        if (!newPassword) return;
+        await api.post("/auth/reset-password", {
+          token: response.data.resetToken,
+          password: newPassword,
+        });
+        alert("Password updated. Please log in again.");
+      } else {
+        alert(response.data.message);
+      }
+    } catch (resetError) {
+      setError(
+        resetError.response?.data?.message ||
+          "Unable to process the password reset request."
+      );
     }
   };
 
@@ -112,6 +140,14 @@ function Login() {
               {loading ? "Logging in..." : "Log in to your account"}
             </button>
           </form>
+
+          <button
+            type="button"
+            className="login-forgot"
+            onClick={handlePasswordReset}
+          >
+            Forgot password?
+          </button>
 
           <p className="login-signup">
             New to TradeSphere? <Link to="/signup">Create an account</Link>

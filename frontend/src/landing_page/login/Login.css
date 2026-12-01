@@ -204,6 +204,21 @@
   text-align: center;
 }
 
+.login-forgot {
+  display: block;
+  margin: 14px auto 0;
+  border: 0;
+  background: transparent;
+  color: #287ab8;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
 .login-signup a {
   color: #287ab8;
   font-weight: 650;

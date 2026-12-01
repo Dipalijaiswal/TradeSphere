@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 
 import BuyActionWindow from "./BuyActionWindow";
+import api from "../api";
 
 const STORAGE_KEY = "tradesphere-paper-account";
 const STARTING_BALANCE = 0;
@@ -99,14 +100,10 @@ export const GeneralContextProvider = (props) => {
 
     let isActive = true;
 
-    fetch("http://localhost:3002/allHoldings")
+    api
+      .get("/allHoldings")
       .then((response) => {
-        if (!response.ok) {
-          throw new Error(`Holdings request failed (${response.status}).`);
-        }
-        return response.json();
-      })
-      .then((startingHoldings) => {
+        const startingHoldings = response.data;
         if (!Array.isArray(startingHoldings)) {
           throw new Error("The holdings response is invalid.");
         }
