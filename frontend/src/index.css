@@ -1,0 +1,160 @@
+
+/* GLOBAL RESET */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* APPLICATION LAYOUT */
+
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  width: 100%;
+  flex: 1 0 auto;
+  display: flow-root;
+  position: relative;
+  overflow: visible;
+}
+
+/* FOOTER */
+
+.app-shell > footer {
+  position: static;
+  display: block;
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: 40px;
+  clear: both;
+}
+
+/* CODE */
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas,
+    "Courier New", monospace;
+}
+
+/* LANDING NAVBAR */
+
+.landing-navbar {
+  position: relative;
+  z-index: 10;
+}
+
+.landing-navbar .container {
+  width: 100%;
+}
+
+.landing-navbar-logo {
+  display: block;
+  width: 130px;
+  max-width: 40vw;
+  height: auto;
+}
+
+.landing-navbar .navbar-nav {
+  align-items: center;
+  gap: 12px;
+}
+
+.landing-navbar .nav-link {
+  margin: 0;
+  padding: 0.65rem 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+  .landing-navbar .navbar-collapse {
+    padding-top: 0.5rem;
+  }
+
+  .landing-navbar .navbar-nav {
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .landing-navbar .nav-link {
+    padding: 0.65rem 0;
+  }
+}
+
+/* SUPPORT HERO */
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+  padding-bottom: 30px;
+}
+
+#supportHero a {
+  color: white;
+}
+
+#supportWrapper {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+#supportHero input {
+  box-sizing: border-box;
+  padding: 20px 30px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* SUPPORT TICKET SECTION */
+
+#supportHero + .container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  #supportWrapper {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  #supportHero input {
+    font-size: 16px;
+    padding: 15px 20px;
+  }
+}
+
+
+.site-footer {
+  position: static;
+  width: 100%;
+  background-color: rgb(250, 250, 250);
+}
+
+.legal-text {
+  font-size: 13px;
+  line-height: 1.7;
+}
