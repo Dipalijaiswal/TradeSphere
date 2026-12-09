@@ -1,14 +1,39 @@
+
+
 # 📈 TradeSphere
 
 ### MERN Stack Paper-Trading Application
 
 A full-stack paper-trading application with signup/login, JWT authentication, refresh-token rotation, password hashing, and password reset support.
 
-🌐 [Live Demo](https://trade-sphere-jet.vercel.app/) | 💻 [GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere) | 👩‍💻 [LinkedIn](https://www.linkedin.com/in/dipali04/)
+[🌐 **Live Demo**](https://trade-sphere-jet.vercel.app/)
+
+[💻 **GitHub Repository**](https://github.com/Dipalijaiswal/TradeSphere)
+
+[👩‍💻 **LinkedIn**](https://www.linkedin.com/in/dipali04/)
 
 ---
 
-## ✨ Key Features
+## 📌 Table of Contents
+
+- [Introduction](#introduction)
+- [Key Features](#key-features)
+- [Technology Stack](#technology-stack)
+- [Local Development](#local-development)
+- [Docker Deployment](#docker-deployment)
+- [Deployment](#deployment)
+- [Project Links](#project-links)
+- [Author](#author)
+
+---
+
+## Introduction
+
+TradeSphere is a MERN stack paper-trading application designed to provide users with a platform to explore stock trading functionality without using real money.
+
+The application includes user authentication, secure password handling, frontend and backend integration, and containerized deployment.
+
+## Key Features
 
 - User Signup and Login
 - JWT Authentication
@@ -19,19 +44,23 @@ A full-stack paper-trading application with signup/login, JWT authentication, re
 - Docker Containerization
 - Cloud Deployment
 
-## 🛠️ Technology Stack
+---
 
-- **Frontend:** React.js, JavaScript, HTML, CSS
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Authentication:** JWT, bcrypt
-- **Containerization:** Docker, Docker Compose
-- **Deployment:** Vercel, Render
-- **Version Control:** Git, GitHub
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js, JavaScript, HTML, CSS | Frontend |
+| Node.js, Express.js | Backend |
+| MongoDB | Database |
+| JWT, bcrypt | Authentication and password security |
+| Docker, Docker Compose | Containerization |
+| Vercel, Render | Deployment |
+| Git, GitHub | Version Control |
 
 ---
 
-## ⚙️ Local Development
+## Local Development
 
 ### Prerequisites
 
@@ -42,22 +71,22 @@ A full-stack paper-trading application with signup/login, JWT authentication, re
 
 ### Setup
 
-**1. Clone the repository**
+**Step 1: Clone the Repository**
 
 ```bash
 git clone https://github.com/Dipalijaiswal/TradeSphere.git
 cd TradeSphere
 ```
 
-**2. Configure Backend**
+**Step 2: Configure Backend**
 
 Copy `backend/.env.example` to `backend/.env` and configure MongoDB and JWT values.
 
-**3. Configure Frontend**
+**Step 3: Configure Frontend**
 
 Copy `frontend/.env.example` to `frontend/.env.local`.
 
-**4. Install and run Backend**
+**Step 4: Install and Run Backend**
 
 ```bash
 cd backend
@@ -65,7 +94,7 @@ npm install
 npm run dev
 ```
 
-**5. Install and run Frontend**
+**Step 5: Install and Run Frontend**
 
 Open another terminal:
 
@@ -77,13 +106,13 @@ npm start
 
 ---
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 TradeSphere supports containerization using Docker and Docker Compose.
 
 ### Prerequisites
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+- Docker Desktop
 - [Docker Compose Documentation](https://docs.docker.com/compose/)
 
 ### Run with Docker
@@ -92,7 +121,7 @@ Copy `backend/.env.example` to `backend/.env` and configure the required environ
 
 Build and start the containers:
 
-```powershell
+```bash
 docker compose up --build
 ```
 
@@ -105,8 +134,8 @@ docker compose up --build
 
 ### Access the Application
 
-- Frontend: http://localhost:3000
-- Backend: http://localhost:3002
+- Frontend: `http://localhost:3000`
+- Backend: `http://localhost:3002`
 
 ### Useful Docker Commands
 
@@ -133,7 +162,7 @@ docker compose up --build
 
 ---
 
-## ☁️ Deployment
+## Deployment
 
 TradeSphere uses the following deployment platforms:
 
@@ -145,9 +174,9 @@ TradeSphere uses the following deployment platforms:
 
 ### Backend – Render
 
-- Deploy `backend/` as a Node.js web service.
-- Use the existing `render.yaml` configuration.
-- Configure the following environment variables:
+1. Deploy `backend/` as a Node.js web service.
+2. Use the existing `render.yaml` configuration.
+3. Configure the following environment variables:
 
 ```env
 MONGO_URL=your_mongodb_connection_string
@@ -158,8 +187,8 @@ FRONTEND_URL=your_vercel_frontend_origin
 
 ### Frontend – Vercel
 
-- Deploy `frontend/` to Vercel.
-- Set the API URL:
+1. Deploy `frontend/` to Vercel.
+2. Set the API URL:
 
 ```env
 REACT_APP_API_URL=your_render_api_url
@@ -167,16 +196,18 @@ REACT_APP_API_URL=your_render_api_url
 
 ---
 
-## 🌐 Project Links
+## Project Links
 
-- **Live Application:** https://trade-sphere-jet.vercel.app/
-- **GitHub Repository:** https://github.com/Dipalijaiswal/TradeSphere
-- **Docker:** https://www.docker.com/
-- **LinkedIn:** https://www.linkedin.com/in/dipali04/
+| Resource | Link |
+|---|---|
+| Live Application | [TradeSphere](https://trade-sphere-jet.vercel.app/) |
+| GitHub Repository | [TradeSphere Source Code](https://github.com/Dipalijaiswal/TradeSphere) |
+| Docker | [Official Website](https://www.docker.com/) |
+| LinkedIn | [Dipali Jaiswal](https://www.linkedin.com/in/dipali04/) |
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Dipali Jaiswal**
 
@@ -184,12 +215,14 @@ MCA Candidate | Aspiring Full Stack Developer
 
 Interested in full-stack development, problem-solving, and building practical web applications.
 
+### Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
+- 💻 [GitHub](https://github.com/Dipalijaiswal)
+
 ---
 
-<p align="center">
-  <b>Built with ❤️ by Dipali Jaiswal</b>
-</p>
+**Built with ❤️ by Dipali Jaiswal**
 
-<p align="center">
-  🚀 Learn • Build • Innovate
-</p>
+🚀 Learn • Build • Innovate
+
