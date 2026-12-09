@@ -12,8 +12,6 @@ A full-stack paper-trading application with signup/login, JWT authentication, re
 
 [💻 GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere)
 
-[👩‍💻 LinkedIn](https://www.linkedin.com/in/dipali04/)
-
 ---
 
 ## 📌 Table of Contents
