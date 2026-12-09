@@ -225,6 +225,8 @@ Interested in full-stack development, problem-solving, and building practical we
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
 - 🐙 [GitHub](https://github.com/Dipalijaiswal)
 - 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
+- 🟢 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dipalijaij870?tab=activity)
+
 
 ---
 
