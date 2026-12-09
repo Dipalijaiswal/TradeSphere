@@ -221,10 +221,12 @@ MCA Candidate | Aspiring Full Stack Developer
 
 Interested in full-stack development, problem-solving, and building practical web applications.
 
-### Connect With Me
+
+- ## 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
-- 💻 [GitHub](https://github.com/Dipalijaiswal)
+- 🐙 [GitHub](https://github.com/Dipalijaiswal)
+- 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
 
 ---
 
