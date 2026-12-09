@@ -1,16 +1,18 @@
 
 
+
+
 # 📈 TradeSphere
 
 ### MERN Stack Paper-Trading Application
 
 A full-stack paper-trading application with signup/login, JWT authentication, refresh-token rotation, password hashing, and password reset support.
 
-[🌐 **Live Demo**](https://trade-sphere-jet.vercel.app/)
+[🌐 Live Demo](https://trade-sphere-jet.vercel.app/)
 
-[💻 **GitHub Repository**](https://github.com/Dipalijaiswal/TradeSphere)
+[💻 GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere)
 
-[👩‍💻 **LinkedIn**](https://www.linkedin.com/in/dipali04/)
+[👩‍💻 LinkedIn](https://www.linkedin.com/in/dipali04/)
 
 ---
 
@@ -32,6 +34,8 @@ A full-stack paper-trading application with signup/login, JWT authentication, re
 TradeSphere is a MERN stack paper-trading application designed to provide users with a platform to explore stock trading functionality without using real money.
 
 The application includes user authentication, secure password handling, frontend and backend integration, and containerized deployment.
+
+---
 
 ## Key Features
 
@@ -129,13 +133,13 @@ docker compose up --build
 
 | Container | Service | Port Mapping |
 |---|---|---|
-| tradesphere-frontend | Frontend | 3000:80 |
-| tradesphere-backend | Backend | 3002:3002 |
+| `tradesphere-frontend` | [Frontend](http://localhost:3000) | `3000:80` |
+| `tradesphere-backend` | [Backend](http://localhost:3002) | `3002:3002` |
 
 ### Access the Application
 
-- Frontend: `http://localhost:3000`
-- Backend: `http://localhost:3002`
+- **Frontend:** [http://localhost:3000](http://localhost:3000)
+- **Backend:** [http://localhost:3002](http://localhost:3002)
 
 ### Useful Docker Commands
 
@@ -204,6 +208,8 @@ REACT_APP_API_URL=your_render_api_url
 | GitHub Repository | [TradeSphere Source Code](https://github.com/Dipalijaiswal/TradeSphere) |
 | Docker | [Official Website](https://www.docker.com/) |
 | LinkedIn | [Dipali Jaiswal](https://www.linkedin.com/in/dipali04/) |
+| Local Frontend | [Open Frontend](http://localhost:3000) |
+| Local Backend | [Open Backend](http://localhost:3002) |
 
 ---
 
